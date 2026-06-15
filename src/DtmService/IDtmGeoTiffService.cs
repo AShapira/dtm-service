@@ -1,5 +1,7 @@
 namespace DtmService;
 
+using GeoJSON.Net.Feature;
+
 public interface IDtmGeoTiffService : IDisposable
 {
     DtmGeoTiffMetadata Metadata { get; }
@@ -10,5 +12,8 @@ public interface IDtmGeoTiffService : IDisposable
 
     int CachedBlockCount { get; }
 
-    Task<string> SampleGeoJsonAsync(string featureCollectionGeoJson, CancellationToken cancellationToken = default);
+    Task<FeatureCollection> SampleAsync(
+        FeatureCollection input,
+        DtmSamplingOptions? options = null,
+        CancellationToken cancellationToken = default);
 }

@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/DtmService.ConsoleDemo/DtmService.ConsoleDemo.csproj" />
+  </Folder>
   <Folder Name="/src/">
     <Project Path="src/DtmService/DtmService.csproj" />
   </Folder>
